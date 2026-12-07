@@ -1,0 +1,10 @@
+langgraph>=0.2
+langchain-google-genai>=2.0
+langchain-core>=0.3
+streamlit>=1.38
+pandas>=2.0
+numpy>=1.26
+networkx>=3.2
+matplotlib>=3.8
+pytest>=8.0
+python-dotenv>=1.0

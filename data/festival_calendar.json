@@ -1,0 +1,10 @@
+[
+  {"start": "2026-11-06", "end": "2026-11-06", "name": "Dhanteras", "type": "festival",
+   "note": "Traditional day for buying gold, jewellery and utensils; high-value purchases are common"},
+  {"start": "2026-11-08", "end": "2026-11-08", "name": "Diwali", "type": "festival",
+   "note": "Main festival of lights; shopping, gifting and sweets spending spikes"},
+  {"start": "2026-11-11", "end": "2026-11-11", "name": "11.11 online sale", "type": "sale",
+   "note": "Online shopping sale; flash-sale purchases often start at midnight"},
+  {"start": "2026-11-01", "end": "2026-12-15", "name": "Peak wedding season", "type": "season",
+   "note": "Large vendor payments (jewellery, clothes, catering, venues) are common"}
+]
