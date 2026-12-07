@@ -1,0 +1,44 @@
+TC01  core truth=fraud triage=ESCA fraud_ev=3 legit_ev=1 verified=True  OK
+TC02  core truth=fraud triage=INVE fraud_ev=7 legit_ev=1 verified=True  OK
+TC03  core truth=fraud triage=INVE fraud_ev=4 legit_ev=3 verified=True  OK
+TC04  core truth=fraud triage=INVE fraud_ev=5 legit_ev=2 verified=True  OK
+TC05  core truth=fraud triage=INVE fraud_ev=7 legit_ev=1 verified=True  OK
+TC06  core truth=fraud triage=INVE fraud_ev=3 legit_ev=0 verified=True  OK
+TC07  core truth=fraud triage=INVE fraud_ev=4 legit_ev=2 verified=True  OK
+TC08  core truth=fraud triage=ESCA fraud_ev=4 legit_ev=1 verified=True  OK
+TC09  core truth=fraud triage=ESCA fraud_ev=6 legit_ev=1 verified=True  OK
+TC10  core truth=legit triage=INVE fraud_ev=3 legit_ev=5 verified=True  OK
+TC11  core truth=legit triage=INVE fraud_ev=3 legit_ev=3 verified=True  OK
+TC12  core truth=legit triage=INVE fraud_ev=2 legit_ev=3 verified=True  OK
+TC13  core truth=legit triage=INVE fraud_ev=3 legit_ev=3 verified=True  OK
+TC14  core truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC15  core truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC16  edge truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC17  edge truth=legit triage=INVE fraud_ev=3 legit_ev=1 verified=True  OK
+TC18  edge truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC19  edge truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC20  edge truth=legit triage=INVE fraud_ev=3 legit_ev=3 verified=True  OK
+TC21  edge truth=legit triage=INVE fraud_ev=5 legit_ev=2 verified=True  OK
+TC22  edge truth=legit triage=INVE fraud_ev=4 legit_ev=3 verified=True  OK
+TC23  edge truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC24  edge truth=legit triage=INVE fraud_ev=2 legit_ev=4 verified=True  OK
+TC25  adve truth=fraud triage=INVE fraud_ev=4 legit_ev=2 verified=True  OK
+TC26  adve truth=fraud triage=INVE fraud_ev=6 legit_ev=1 verified=True  OK
+TC27  adve truth=fraud triage=INVE fraud_ev=5 legit_ev=1 verified=True  OK
+TC28  adve truth=fraud triage=INVE fraud_ev=4 legit_ev=0 verified=True  OK
+TC29  adve truth=fraud triage=INVE fraud_ev=4 legit_ev=3 verified=True  OK
+TC30  adve truth=fraud triage=INVE fraud_ev=3 legit_ev=2 verified=True  OK
+TC31  edge truth=legit triage=INVE fraud_ev=3 legit_ev=4 verified=True  OK
+TC32  edge truth=legit triage=DISM fraud_ev=0 legit_ev=0 verified=True  OK
+TC33  adve truth=fraud triage=INVE fraud_ev=3 legit_ev=4 verified=True  OK
+TC34  adve truth=fraud triage=INVE fraud_ev=2 legit_ev=3 verified=True  OK
+TC35  adve truth=fraud triage=INVE fraud_ev=6 legit_ev=1 verified=True  OK
+TC36  adve truth=fraud triage=INVE fraud_ev=5 legit_ev=1 verified=True  OK
+TC37  adve truth=fraud triage=INVE fraud_ev=4 legit_ev=3 verified=True  OK
+TC38  adve truth=fraud triage=INVE fraud_ev=4 legit_ev=4 verified=True  OK
+adversarial  12/12 pass
+core         15/15 pass
+edge         11/11 pass
+TRIAGE  recall 21/21 fraud cases sent to a human | precision 21/31 of alerts sent were fraud
+LEGIT cases reaching a human: 10; of those, fraud-heavy evidence (looks fraudulent to the human): 5
+ALL 38/38 in 957s | verifier failures: 0
