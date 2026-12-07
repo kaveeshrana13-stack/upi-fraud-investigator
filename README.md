@@ -98,7 +98,7 @@ receivers, probe-then-drain).
 |---|---|
 | Fraud cases that triage sent to a human | **21 / 21** |
 | Alerts sent to a human that were fraud | 21 / 31 (precision 68%) |
-| Legit cases dismissed by triage | 11 / 21 |
+| Legit cases dismissed by triage | 7 / 17 |
 | Legit cases that reach a human | 10; **5 of them show fraud-heavy evidence** |
 | Verifier failures | **0 / 38** |
 | Evidence-quality check | 38 / 38 (core 15/15, edge 11/11, adversarial 12/12) |
